@@ -25,7 +25,7 @@ Before Serendipity went full time I spent 12 years at PowerSchool in implementat
 |---|---|---|
 | **[Upfront](https://serendipitytechnology.com/services/upfront)** | Quote, approve, and get paid on one branded page. Money lands in each business's own Stripe account. Also does recurring billing, e-signature, and a running statement of account. | Next.js, TypeScript, Drizzle, Postgres with forced row-level security, Stripe Connect + Billing, Logto |
 | **[Sabal](https://getsabal.com)** | Membership and committee management for clubs, caucuses, and nonprofits. One roster per person, modules on top (Projects, Membership, dues, renewals, preferences). | Same house stack. Membership status is computed from an append-only dues ledger, not a stored flag. |
-| **PrecinctWins** | Precinct-level voter data, mapping, and GOTV tracking for campaigns. Works statewide data sets with millions of records. | TypeScript front ends over a read-only data API, geocoding, and large-batch ingest |
+| **PrecinctWins (http://precinctwins.com)** | Precinct-level voter data, mapping, and GOTV tracking for campaigns. Works statewide data sets with millions of records. | TypeScript front ends over a read-only data API, geocoding, and large-batch ingest |
 | **Platform Console** | My owner-only control plane across every product: tenant registry, per-product config, billing view, audit log. | MFA, a pinned owner identity on every request, M2M tokens into each product, never bypasses tenant isolation |
 
 **Managed platforms for clients**
